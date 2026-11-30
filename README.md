@@ -59,4 +59,4 @@ Unlike standard multi-RTMP plugins that only clone your main OBS canvas, **Multi
 
 * 🌐 **Official Website & Guides:** [https://multistreamsource.com](https://multistreamsource.com)
 * 🇪🇸 **Versión en Español:** [https://multistreamsource.comes/](https://multistreamsource.comes/)
-* ✉️ **Support:** `multistreamsource@proton.me` *(o cambia esto si usas support@multistreamsource.com)*
+* ✉️ **Support:** `multistreamsource@proton.me`
