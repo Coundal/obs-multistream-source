@@ -1,16 +1,10 @@
-# obs-multistream-source
-Stream OBS sources and scenes separately over RTMP, RTMPS, and SRT. Per-output audio delay, Opus codec support, and 5-day free trial for OBS Studio 31+ (Windows).
 # MultiStream Source — Stream OBS Sources Separately (RTMP & SRT)
 
-[![Website](https://shields.io)](https://multistreamsource.com)
-[![OBS Studio](https://shields.io)](https://multistreamsource.com#download)
-[![Free Trial](https://shields.io)](https://multistreamsource.com#pricing)
+**Official Website:** [multistreamsource.com](https://multistreamsource.com) · **OBS Studio:** 31+ (Windows 10/11) · **Trial:** 5-Day Free Trial (then €4.99 lifetime)
 
 **MultiStream Source** is an OBS Studio plugin that lets you stream individual sources or scenes separately over **RTMP, RTMPS, and SRT**—without duplicating your entire main program (PGM) output.
 
 👉 **[Download the 5-Day Free Trial (Windows 10/11)](https://multistreamsource.com#download)** — *No account or credit card required.*
-
-![MultiStream Source OBS Dock Preview](https://multistreamsource.comobs-en.jpg)
 
 ---
 
@@ -18,10 +12,10 @@ Stream OBS sources and scenes separately over RTMP, RTMPS, and SRT. Per-output a
 
 Unlike standard multi-RTMP plugins that only clone your main OBS canvas, **MultiStream Source** turns any individual source or scene into an independent live stream:
 
-* 🎯 **Stream OBS Sources Separately:** Send a **clean feed** (without overlays or alerts) to YouTube or a remote producer while streaming your full layout to Twitch.
-* 📡 **Native RTMP, RTMPS & SRT Support:** Output simultaneously to platforms via RTMP/RTMPS and to remote servers or IRL setups via low-latency **SRT**.
-* 🔊 **Per-Output Audio Delay & Opus Codec:** Fine-tune audio sync independently for each destination and stream high-efficiency audio with **Opus**.
-* 🖥️ **Unified OBS Dock Panel:** Manage all your active streams, bitrates, and connections directly inside OBS (`Docks → MultiStream Source`).
+* **Stream OBS Sources Separately:** Send a **clean feed** (without overlays or alerts) to YouTube or a remote producer while streaming your full layout to Twitch.
+* **Native RTMP, RTMPS & SRT Support:** Output simultaneously to platforms via RTMP/RTMPS and to remote servers or IRL setups via low-latency **SRT**.
+* **Per-Output Audio Delay & Opus Codec:** Fine-tune audio sync independently for each destination and stream high-efficiency audio with **Opus**.
+* **Unified OBS Dock Panel:** Manage all your active streams, bitrates, and connections directly inside OBS (`Docks → MultiStream Source`).
 
 ---
 
@@ -39,10 +33,10 @@ Unlike standard multi-RTMP plugins that only clone your main OBS canvas, **Multi
 
 | Feature | MultiStream Source | obs-multi-rtmp | Source Record |
 | :--- | :---: | :---: | :---: |
-| **Choose specific source/scene per output** | ✅ | ❌ (PGM only) | ✅ (Local file only) |
-| **Live streaming over RTMP / RTMPS** | ✅ | ✅ | ❌ |
-| **Native SRT output support** | ✅ | ❌ | ❌ |
-| **Per-output audio delay & Opus** | ✅ | ❌ | ❌ |
+| **Choose specific source/scene per output** | Yes | No (PGM only) | Yes (Local file only) |
+| **Live streaming over RTMP / RTMPS** | Yes | Yes | No |
+| **Native SRT output support** | Yes | No | No |
+| **Per-output audio delay & Opus** | Yes | No | No |
 | **Pricing** | **5-day free trial, then €4.99 lifetime** | Free | Free |
 
 ---
@@ -57,6 +51,6 @@ Unlike standard multi-RTMP plugins that only clone your main OBS canvas, **Multi
 
 ## Support & Links
 
-* 🌐 **Official Website & Guides:** [https://multistreamsource.com](https://multistreamsource.com)
-* 🇪🇸 **Versión en Español:** [https://multistreamsource.comes/](https://multistreamsource.comes/)
-* ✉️ **Support:** `multistreamsource@proton.me`
+* **Official Website & Guides:** [https://multistreamsource.com](https://multistreamsource.com)
+* **Versión en Español:** [https://multistreamsource.comes/](https://multistreamsource.comes/)
+* **Support:** `multistreamsource@proton.me`
