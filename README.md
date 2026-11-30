@@ -33,11 +33,12 @@ Unlike standard multi-RTMP plugins that only clone your main OBS canvas, **Multi
 
 | Feature | MultiStream Source | obs-multi-rtmp | Source Record |
 | :--- | :---: | :---: | :---: |
-| **Choose specific source/scene per output** | Yes | No (PGM only) | Yes (Local file only) |
-| **Live streaming over RTMP / RTMPS** | Yes | Yes | No |
-| **Native SRT output support** | Yes | No | No |
-| **Per-output audio delay & Opus** | Yes | No | No |
+| **Choose specific source/scene per output** | ✅ | ❌ (PGM only) | ✅ (Local file only) |
+| **Live streaming over RTMP / RTMPS** | ✅ | ✅ | ❌ |
+| **Native SRT output support** | ✅ | ❌ | ❌ |
+| **Per-output audio delay & Opus** | ✅ | ❌ | ❌ |
 | **Pricing** | **5-day free trial, then €4.99 lifetime** | Free | Free |
+
 
 ---
 
