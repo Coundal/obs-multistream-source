@@ -2,9 +2,9 @@
 
 **Official Website:** [multistreamsource.com](https://multistreamsource.com) · **OBS Studio:** 31+ (Windows 10/11) · **Trial:** 5-Day Free Trial (then €4.99 lifetime)
 
-**MultiStream Source** is an OBS Studio plugin that lets you stream individual sources or scenes separately over **RTMP, RTMPS, and SRT**—without duplicating your entire main program (PGM) output.
+**MultiStream Source** is an OBS Studio plugin that lets you stream individual sources or scenes separately over **RTMP, RTMPS, and SRT**, without duplicating your entire main program (PGM) output.
 
-👉 **[Download the 5-Day Free Trial (Windows 10/11)](https://multistreamsource.com#download)** — *No account or credit card required.*
+👉 **[Download the 5-Day Free Trial (Windows 10/11)](https://multistreamsource.com/#download)** — *No account or credit card required.*
 
 ---
 
@@ -21,11 +21,11 @@ Unlike standard multi-RTMP plugins that only clone your main OBS canvas, **Multi
 
 ## Common Use Cases & Guides
 
-* **[How to Stream OBS Sources Separately](https://multistreamsource.comstream-obs-source-separately/)** — Route different scenes or cameras to different platforms at once.
-* **[OBS: Send a Clean Feed to YouTube](https://multistreamsource.comobs-send-clean-feed-to-youtube/)** — Stream gameplay or camera without Twitch alerts/overlays.
-* **[OBS Multiple SRT Outputs](https://multistreamsource.comobs-multiple-srt-outputs/)** — Push simultaneous SRT streams to backup servers or second PCs.
-* **[OBS Multi RTMP with Audio Delay per Output](https://multistreamsource.comobs-multi-rtmp-with-audio-delay/)** — Fix platform-specific audio sync drift.
-* **[Source Record Alternative for Live Streaming](https://multistreamsource.comsource-record-obs-live-stream-alternative/)** — Stream isolated sources live instead of only recording locally.
+* **[How to Stream OBS Sources Separately](https://multistreamsource.com/stream-obs-source-separately/)** — Route different scenes or cameras to different platforms at once.
+* **[OBS: Send a Clean Feed to YouTube](https://multistreamsource.com/obs-send-clean-feed-to-youtube/)** — Stream gameplay or camera without Twitch alerts/overlays.
+* **[OBS Multiple SRT Outputs](https://multistreamsource.com/obs-multiple-srt-outputs/)** — Push simultaneous SRT streams to backup servers or second PCs.
+* **[OBS Multi RTMP with Audio Delay per Output](https://multistreamsource.com/obs-multi-rtmp-with-audio-delay/)** — Fix platform-specific audio sync drift.
+* **[Source Record Alternative for Live Streaming](https://multistreamsource.com/source-record-obs-live-stream-alternative/)** — Stream isolated sources live instead of only recording locally.
 
 ---
 
@@ -33,18 +33,19 @@ Unlike standard multi-RTMP plugins that only clone your main OBS canvas, **Multi
 
 | Feature | MultiStream Source | obs-multi-rtmp | Source Record |
 | :--- | :---: | :---: | :---: |
-| **Choose specific source/scene per output** | ✅ | ❌ (PGM only) | ✅ (Local file only) |
-| **Live streaming over RTMP / RTMPS** | ✅ | ✅ | ❌ |
-| **Native SRT output support** | ✅ | ❌ | ❌ |
+| **Choose specific source/scene per output** | ✅ | ❌ (PGM only) | ✅ (recording) |
+| **Live streaming over RTMP / RTMPS** | ✅ | ✅ | Recording-focused |
+| **Native SRT output support** | ✅ | ❌ | Recording-focused |
 | **Per-output audio delay & Opus** | ✅ | ❌ | ❌ |
 | **Pricing** | **5-day free trial, then €4.99 lifetime** | Free | Free |
 
+*Comparison based on each plugin's public documentation at the time of writing. Check their pages for the latest features.*
 
 ---
 
 ## Installation (Windows 10/11 · OBS Studio 31+)
 
-1. Download the latest Windows installer (`v1.0.4`) from **[multistreamsource.com](https://multistreamsource.com#download)** or the **[Releases](../../releases)** tab.
+1. Download the latest Windows installer (`v1.0.6`) from **[multistreamsource.com](https://multistreamsource.com/#download)** or the **[Releases](../../releases)** tab.
 2. Run the installer *(if Windows SmartScreen shows an "unknown publisher" notice, click **More info → Run anyway**)*.
 3. Open **OBS Studio** and go to **Docks → MultiStream Source**.
 
@@ -53,5 +54,11 @@ Unlike standard multi-RTMP plugins that only clone your main OBS canvas, **Multi
 ## Support & Links
 
 * **Official Website & Guides:** [https://multistreamsource.com](https://multistreamsource.com)
-* **Versión en Español:** [https://multistreamsource.comes/](https://multistreamsource.comes/)
+* **Versión en Español:** [https://multistreamsource.com/es/](https://multistreamsource.com/es/)
 * **Support:** `multistreamsource@proton.me`
+
+---
+
+## License
+
+MultiStream Source is free software under the GNU General Public License, version 2 or (at your option) any later version. The source code is available on request: `multistreamsource@proton.me`. A license key (4.99 €, lifetime, valid for 1 computer) unlocks the official installer after the 5-day free trial.
