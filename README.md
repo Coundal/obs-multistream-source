@@ -2,7 +2,7 @@
 
 **Official Website:** [multistreamsource.com](https://multistreamsource.com) · **OBS Studio:** 31+ (Windows 10/11) · **Trial:** 5-Day Free Trial (then €4.99 lifetime)
 
-**MultiStream Source** is an OBS Studio plugin that lets you stream individual sources or scenes separately over **RTMP, RTMPS, and SRT**, without duplicating your entire main program (PGM) output.
+**MultiStream Source** is an OBS Studio plugin that lets you stream individual sources or scenes separately over **RTMP, RTMPS, and SRT**—without duplicating your entire main program (PGM) output.
 
 👉 **[Download the 5-Day Free Trial (Windows 10/11)](https://multistreamsource.com/#download)** — *No account or credit card required.*
 
@@ -29,17 +29,13 @@ Unlike standard multi-RTMP plugins that only clone your main OBS canvas, **Multi
 
 ---
 
-## Quick Comparison
+## How is it different?
 
-| Feature | MultiStream Source | obs-multi-rtmp | Source Record |
-| :--- | :---: | :---: | :---: |
-| **Choose specific source/scene per output** | ✅ | ❌ (PGM only) | ✅ (recording) |
-| **Live streaming over RTMP / RTMPS** | ✅ | ✅ | Recording-focused |
-| **Native SRT output support** | ✅ | ❌ | Recording-focused |
-| **Per-output audio delay & Opus** | ✅ | ❌ | ❌ |
-| **Pricing** | **5-day free trial, then €4.99 lifetime** | Free | Free |
+Multi-RTMP plugins such as obs-multi-rtmp are built to send your main OBS output to several RTMP destinations. **MultiStream Source works per output**: each output gets its own source or scene, with RTMP, RTMPS and SRT, its own audio delay and Opus or AAC audio, and a live bitrate meter for each one. See the full comparisons on the website:
 
-*Comparison based on each plugin's public documentation at the time of writing. Check their pages for the latest features.*
+* [OBS multistream plugins compared](https://multistreamsource.com/blog/obs-multistream-plugins-compared/)
+* [Multiple RTMP Outputs comparison](https://multistreamsource.com/blog/liveoutputs-vs-multiple-rtmp-outputs/)
+* [Source Record alternative](https://multistreamsource.com/source-record-obs-live-stream-alternative/)
 
 ---
 
